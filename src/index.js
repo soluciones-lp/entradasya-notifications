@@ -70,7 +70,7 @@ async function send(req, res, { to, mail, ref }) {
   }
 }
 
-// ---- Rutas del contrato: ../../contratos/notifications.md ----
+// ---- Rutas del contrato: https://github.com/soluciones-lp/eventos/blob/main/contratos/notifications.md ----
 
 app.post('/notifications/order-confirmation', requireInternal, asyncHandler(async (req, res) => {
   const b = req.body || {};

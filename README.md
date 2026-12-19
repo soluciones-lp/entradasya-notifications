@@ -6,7 +6,7 @@
 | **Tecnología** | Node.js 20 + Express + Nodemailer |
 | **Puerto** | 3006 (**interno**: Nginx no lo publica) |
 | **Base de datos** | Ninguna. Solo escribe en sus logs |
-| **Contrato** | [contratos/notifications.md](../../contratos/notifications.md) y [acuerdos globales](../../contratos/00-acuerdos-globales.md) |
+| **Contrato** | [contratos/notifications.md](https://github.com/soluciones-lp/eventos/blob/main/contratos/notifications.md) y [acuerdos globales](https://github.com/soluciones-lp/eventos/blob/main/contratos/00-acuerdos-globales.md) |
 
 Envía los correos del sistema a **Mailpit**, que los muestra en `http://localhost:8025` sin enviarlos de verdad.
 
